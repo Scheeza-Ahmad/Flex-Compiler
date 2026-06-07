@@ -1,0 +1,78 @@
+// ============================================================
+// Mini Program — ScheezaAhmad's Custom Language
+// Roll: L1S23BSCS0045
+// This program demonstrates: 3 conditions, 1 loop, 1 function
+// All identifiers start with S/s, end with d/D
+// All strings start with "S or "s
+// ============================================================
+
+// Function to calculate factorial
+func S_factoriald(S_numbd) {
+    // Condition 1: base case check
+    agar S_numbd == 0 {
+        return 1;
+    }
+    warna {
+        return S_numbd * S_factoriald(S_numbd - 1);
+    }
+    khatam
+}
+
+// Function to check if a number is even
+func S_isEvend(S_valued) {
+    S_resultd = S_valued %%= 2;
+    agar S_resultd == 0 {
+        return true;
+    }
+    warna {
+        return false;
+    }
+    khatam
+}
+
+// Main program starts
+shuru
+
+// Variable declarations (identifiers: start S, end d)
+int S_counterd   = 0;
+int S_totald     = 0;
+float S_averaged = 0.0;
+
+// Binary number usage (R divisible by 5 → binary allowed)
+int S_flagsd     = 0b1010;
+int S_masksd     = 0b1111;
+
+// Exponential number usage (R odd → exponential allowed)
+float S_epsilond = 1.5e-4;
+float S_biggestd = 9.9E10;
+
+// Loop: jabtak (while loop in Roman Urdu)
+jabtak S_counterd < 10 {
+    // Condition 2: print even numbers only
+    agar S_isEvend(S_counterd) == true {
+        print$ "Sevd\n";
+        S_totald = S_totald + S_counterd;
+    }
+    warna {
+        print$ "Sodd value\n";
+    }
+    S_counterd = S_counterd + 1;
+}
+
+// Condition 3: custom operator **> check
+agar S_totald **> 20 {
+    print$ "Sum is greater\n";
+    S_averaged = S_totald / 5.0;
+}
+warna {
+    print$ "Sum is small\n";
+}
+
+// Call factorial function
+int S_factResd = S_factoriald(5);
+print$ "Scheeza done\n";
+
+// go#back to start if needed
+go#back;
+
+khatam

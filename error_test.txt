@@ -1,0 +1,23 @@
+// Error Test File — ScheezaAhmad L1S23BSCS0045
+// Yeh file deliberately galat cheezein contain karti hai taake error handling check ho sake
+
+// Error 1: Invalid identifier (S se shuru nahi)
+int counter = 0;
+
+// Error 2: Invalid identifier (S se shuru hai but d pe khatam nahi)
+int Stest = 5;
+
+// Error 3: Hex number (R=45 odd hai, hex allowed nahi)
+int S_xad = 0xFF;
+
+// Error 4: Invalid binary (2-9 digits allowed nahi 0b ke baad)
+int S_badd = 0b1023;
+
+// Error 5: Unterminated string (closing " nahi hai)
+print$ "Sthis string never ends
+
+// Error 6: String S se shuru nahi
+print$ "hello world";
+
+// Error 7: Unknown symbol (#)
+int S_ad = 5 # 3;
